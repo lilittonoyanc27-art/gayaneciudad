@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#2a1838" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="GAYANE — Vida de invierno en Madrid. Un mundo abierto en 3D para aprender español." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@400;600;700&family=Noto+Sans+Armenian:wght@400;600&display=swap" rel="stylesheet" />
+  <title>GAYANE — Vida de invierno en Madrid</title>
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="loading">
+    <div class="ld-flake">❄</div>
+    <div class="ld-text">Cargando Madrid… <span>Բեռնվում է Մադրիդը…</span></div>
+    <div class="ld-bar"><i></i></div>
+  </div>
+
+  <div id="title" class="hidden">
+    <div class="t-glow"></div>
+    <h1 class="t-name">GAYANE</h1>
+    <div class="t-sub">Vida de invierno en Madrid</div>
+    <div class="t-motto"></div>
+    <div class="t-buttons"></div>
+    <div class="t-foot"></div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="stats"></div>
+    <div id="clock"></div>
+    <div id="objective"></div>
+    <canvas id="minimap" width="200" height="200"></canvas>
+    <div id="speedo"></div>
+    <div id="prompt"></div>
+    <div id="toasts"></div>
+    <div id="hudbtns">
+      <button id="btnPhone" title="Teléfono (P)">📱</button>
+      <button id="btnMenu" title="Menú (Esc)">⚙️</button>
+      <button id="btnFull" title="Pantalla completa">⛶</button>
+      <button id="btnCam" title="Cámara (V)">🎥</button>
+      <button id="btnHome" title="Menú principal">🏠</button>
+    </div>
+    <div id="mirror"></div>
+    <div id="touch"></div>
+  </div>
+
+  <div id="phone"></div>
+  <div id="dialog"></div>
+  <div id="fade"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
